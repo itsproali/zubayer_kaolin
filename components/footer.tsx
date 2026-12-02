@@ -64,7 +64,7 @@ export function Footer() {
             © <Year /> {site.name}. All rights reserved.
           </p>
           <p>
-            Made with <span className="text-moon" aria-label="love">♥</span> by{" "}
+            Concept redesign, made with <span className="text-moon" aria-label="love">♥</span> by{" "}
             <a
               href="https://mdali.dev"
               target="_blank"

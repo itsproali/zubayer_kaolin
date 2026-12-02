@@ -63,7 +63,17 @@ export function Footer() {
           <p>
             © <Year /> {site.name}. All rights reserved.
           </p>
-          <p>Captured with love from {site.location}.</p>
+          <p>
+            Made with <span className="text-moon" aria-label="love">♥</span> by{" "}
+            <a
+              href="https://mdali.dev"
+              target="_blank"
+              rel="noopener"
+              className="text-star/80 underline decoration-white/20 underline-offset-4 transition hover:text-moon hover:decoration-moon"
+            >
+              mdali.dev
+            </a>
+          </p>
         </div>
       </div>
     </footer>

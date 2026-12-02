@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Zubuyer Kaolin — Portfolio
 
-## Getting Started
+A modern redesign of [zubuyerkaolin.com](https://zubuyerkaolin.com) built with **Next.js 16 (App Router)**, **Tailwind CSS v4**, **Motion**, **yet-another-react-lightbox** and **OpenSeadragon**.
 
-First, run the development server:
+## Getting started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm install
+pnpm dev        # http://localhost:3000
+pnpm build && pnpm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Pages
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Route          | What's there                                                        |
+| -------------- | ------------------------------------------------------------------- |
+| `/`            | Hero, featured-on marquee, bio, selected works, shop, videos, journal |
+| `/about`       | Full bio, timeline, dark-sky advocacy, press & media kit           |
+| `/astro`       | Filterable astrophotography gallery with lightbox + zoom           |
+| `/art`         | Digital art & animation masonry gallery                            |
+| `/gears`       | Cameras, lenses, telescopes, mounts, tripods, filters (affiliate links) |
+| `/shop`, `/shop/[slug]` | Limited edition prints; "Order" links to the existing WooCommerce product page |
+| `/blog`, `/blog/[slug]` | Journal posts, incl. interactive deep-zoom moon mosaics     |
+| `/contact`     | Contact form (server action)                                       |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Old WordPress URLs (`/<post-slug>/`, `/product/<slug>/`, `/gallery/`) redirect to the new routes.
 
-## Learn More
+## Content
 
-To learn more about Next.js, take a look at the following resources:
+- `content/data.json` — astro/art images, products and blog posts imported from the original site.
+- `content/dims.json` — intrinsic image sizes (used for masonry layouts).
+- `lib/gears.ts` — gear list. `lib/site.ts` — nav, socials, featured-on, YouTube videos.
+- `public/images/**` — all images, downloaded locally.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Configuration
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| Env var               | Purpose                                                                 |
+| --------------------- | ----------------------------------------------------------------------- |
+| `CONTACT_WEBHOOK_URL` | Endpoint that receives contact form submissions as JSON (Formspree, Web3Forms, Zapier, Slack…). In dev, messages are logged to the console if unset. |
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Deep-zoom tiles are still served from the original server via the `/deepzoom/*` rewrite in `next.config.ts`; copy them into `public/deepzoom` if the WordPress site is retired.

@@ -37,10 +37,10 @@ export default function Home() {
           fill
           priority
           sizes="100vw"
-          className="object-cover object-[70%_center] opacity-80"
+          className="object-cover object-[58%_center] opacity-90 md:object-[70%_center]"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/40 to-ink/30" />
-        <div className="absolute inset-0 bg-gradient-to-r from-ink/80 via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/30 to-ink/20" />
+        <div className="absolute inset-0 bg-gradient-to-r from-ink/70 via-ink/10 to-transparent" />
 
         <div className="container-x relative pb-16 md:pb-24">
           <Reveal>

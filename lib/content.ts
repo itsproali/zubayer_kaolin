@@ -22,7 +22,7 @@ export type Post = {
   content: string;
 };
 
-const dims = dimsJson as Record<string, [number, number]>;
+const dims: Record<string, number[]> = dimsJson;
 
 /** Intrinsic size of a local image (falls back to 4:3). */
 export function size(src: string) {

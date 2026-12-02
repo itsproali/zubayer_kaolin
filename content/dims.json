@@ -1,0 +1,494 @@
+{
+ "/images/about/ZK_Portrait_LO.jpg": [
+  1333,
+  2000
+ ],
+ "/images/about/ZK_shooting.jpg": [
+  1080,
+  1350
+ ],
+ "/images/about/ZK_website_Image_01.jpg": [
+  1920,
+  1080
+ ],
+ "/images/art/Bloom.jpg": [
+  1024,
+  600
+ ],
+ "/images/art/CrackingOpen_n.jpg": [
+  1920,
+  1080
+ ],
+ "/images/art/FrozenInTime.jpg": [
+  1024,
+  1024
+ ],
+ "/images/art/IMG_6641.jpg": [
+  1024,
+  1024
+ ],
+ "/images/art/IMG_7870.jpg": [
+  683,
+  1024
+ ],
+ "/images/art/IQAR5707.jpg": [
+  1000,
+  1000
+ ],
+ "/images/art/KF.jpg": [
+  800,
+  533
+ ],
+ "/images/art/OMilkBoy_hi.jpg": [
+  1074,
+  1074
+ ],
+ "/images/art/RajuGood-1.jpg": [
+  1920,
+  1080
+ ],
+ "/images/art/fractal_pyramid2.jpg": [
+  1459,
+  1459
+ ],
+ "/images/art/wip-683x1024-1.jpg": [
+  683,
+  1024
+ ],
+ "/images/art/zubuyer-kaolin-clay-in-awe-1.jpg": [
+  1920,
+  855
+ ],
+ "/images/astro/57WaxingGibbousMoon_14JUL2024_V1_OnlyMoon.jpg": [
+  1000,
+  1500
+ ],
+ "/images/astro/Crescent_Nebula_1h40m_24_JULY2023_V6.jpg": [
+  2048,
+  1365
+ ],
+ "/images/astro/FullMoon_FlowerMoon_26May2021_V1.jpg": [
+  2048,
+  1365
+ ],
+ "/images/astro/GiantSunSpot_11MAY2024_V1_Crop.jpg": [
+  2048,
+  1366
+ ],
+ "/images/astro/HOO_PI_EDIT2.jpg": [
+  2048,
+  1318
+ ],
+ "/images/astro/M31_StMartin_17OCT2023_V4.jpg": [
+  2048,
+  1365
+ ],
+ "/images/astro/NorthAmericaNebula_5h25m_17OCT2022_V13.jpg": [
+  2048,
+  1349
+ ],
+ "/images/astro/Orion_Broadband_starless_PI_edit_V3.jpg": [
+  1000,
+  714
+ ],
+ "/images/astro/QuarterMoon.jpg": [
+  1600,
+  656
+ ],
+ "/images/astro/Rosette_Nebula_04MAR2022_V9_crop-rotated.jpg": [
+  2301,
+  1841
+ ],
+ "/images/astro/TarantulaNeb_SHO_NGC2070_09OCT2020_V2.jpg": [
+  2048,
+  1463
+ ],
+ "/images/astro/WaningGibbous_Composit_28APR2024_V1.jpg": [
+  2048,
+  1365
+ ],
+ "/images/blog/12_WaxingCrescentMoon_09JUL2024_V1.jpg": [
+  1000,
+  1500
+ ],
+ "/images/blog/57WaxingGibbousMoon_14JUL2024_V1_OnlyMoon_.jpg": [
+  1000,
+  1500
+ ],
+ "/images/blog/80WaxingGibboous_TTArtisan_19APR2024_V1.jpg": [
+  1000,
+  1500
+ ],
+ "/images/blog/App_AD_Win-1.jpg": [
+  1321,
+  849
+ ],
+ "/images/blog/App_Main_Win.jpg": [
+  1180,
+  570
+ ],
+ "/images/blog/FirstQuarterMoon_BlogCover2.jpg": [
+  1600,
+  1067
+ ],
+ "/images/blog/FullMoon_EVE_22APR2024_V2.jpg": [
+  1000,
+  1500
+ ],
+ "/images/blog/GiantSunSpot_11MAY2024_V2.jpg": [
+  1600,
+  2000
+ ],
+ "/images/blog/IMG_3817.jpg": [
+  1559,
+  1169
+ ],
+ "/images/blog/IMG_3819.jpg": [
+  1170,
+  1560
+ ],
+ "/images/blog/IMG_3827.jpg": [
+  2600,
+  1741
+ ],
+ "/images/blog/IMG_3834.jpg": [
+  1043,
+  1391
+ ],
+ "/images/blog/M16_TTArtisan_16min.jpg": [
+  2000,
+  1336
+ ],
+ "/images/blog/PinkMoon_500mm_23APR2024_V2.jpg": [
+  1000,
+  1500
+ ],
+ "/images/blog/PinkMoon_500mm_OnlyMoon_23APR2024.jpg": [
+  1500,
+  1200
+ ],
+ "/images/blog/TT_500mm6.3Cover.jpg": [
+  2000,
+  1194
+ ],
+ "/images/blog/WaningGib_Cover.jpg": [
+  1500,
+  1000
+ ],
+ "/images/blog/ca.jpg": [
+  1356,
+  724
+ ],
+ "/images/blog/cleanup.jpg": [
+  1666,
+  1130
+ ],
+ "/images/blog/dl_nasa_artemisII_title_img2.jpg": [
+  1500,
+  1000
+ ],
+ "/images/blog/dso_corner_stars.jpg": [
+  1204,
+  1204
+ ],
+ "/images/blog/ed_glass.png": [
+  800,
+  600
+ ],
+ "/images/blog/sharpness.jpg": [
+  945,
+  473
+ ],
+ "/images/blog/vignetting_sonya7C-1.jpg": [
+  1200,
+  357
+ ],
+ "/images/gears/135mm-t22-full-frame-telephoto-cine-ds-157308.png": [
+  800,
+  450
+ ],
+ "/images/gears/CanonEF70-200mmf_4LISUSMLens-1.png": [
+  800,
+  800
+ ],
+ "/images/gears/FullMoon_FlowerMoon_26May2021_V1.jpg": [
+  2048,
+  1365
+ ],
+ "/images/gears/Gears__Cover-1.jpg": [
+  2000,
+  1125
+ ],
+ "/images/gears/IMG_3694.jpg": [
+  890,
+  1112
+ ],
+ "/images/gears/L-eNhance2in.png": [
+  600,
+  600
+ ],
+ "/images/gears/L-eXtreme2in.png": [
+  600,
+  600
+ ],
+ "/images/gears/MSMNomad.png": [
+  600,
+  581
+ ],
+ "/images/gears/MyScope_web.png": [
+  600,
+  600
+ ],
+ "/images/gears/SVBONY_CLS.png": [
+  600,
+  600
+ ],
+ "/images/gears/SVBONY_Halpha.png": [
+  600,
+  384
+ ],
+ "/images/gears/SVBONY_IR685-1.png": [
+  600,
+  600
+ ],
+ "/images/gears/SVBONY_UVIR.png": [
+  600,
+  456
+ ],
+ "/images/gears/SWSA.png": [
+  600,
+  400
+ ],
+ "/images/gears/Sigma_10_20mm_f_4_5_6_EX_DC_381610.png": [
+  800,
+  800
+ ],
+ "/images/gears/Sonya6400.png": [
+  600,
+  399
+ ],
+ "/images/gears/canon501-8.png": [
+  407,
+  369
+ ],
+ "/images/gears/canon600d-1.png": [
+  613,
+  470
+ ],
+ "/images/gears/cullmann-trepied-mundo-522tc.png": [
+  600,
+  600
+ ],
+ "/images/gears/iOptronCem40.png": [
+  800,
+  780
+ ],
+ "/images/gears/nexstar8se.png": [
+  714,
+  714
+ ],
+ "/images/gears/qhy268c.png": [
+  570,
+  570
+ ],
+ "/images/gears/qhy5iii462.png": [
+  600,
+  326
+ ],
+ "/images/gears/qhy5liim.png": [
+  600,
+  600
+ ],
+ "/images/gears/rt80.png": [
+  600,
+  600
+ ],
+ "/images/gears/smallrig_ct10.png": [
+  600,
+  600
+ ],
+ "/images/gears/sony18-105f4.png": [
+  1050,
+  1200
+ ],
+ "/images/gears/sonyA7c_.png": [
+  522,
+  297
+ ],
+ "/images/gears/ttartisan_f50063_b_e_500mm_f_6_3_lens_for_1788325.png": [
+  800,
+  800
+ ],
+ "/images/shop/All_Moon_Flat-scaled.jpg": [
+  1920,
+  2560
+ ],
+ "/images/shop/All_Ts.jpg": [
+  1024,
+  1280
+ ],
+ "/images/shop/Bedroom-Modern-Grey-4-1-scaled.jpeg": [
+  2560,
+  2560
+ ],
+ "/images/shop/Bedroom-Modern-Grey-4-2-scaled.jpeg": [
+  2560,
+  2560
+ ],
+ "/images/shop/Bedroom-Modern-Grey-4-scaled.jpeg": [
+  2560,
+  2560
+ ],
+ "/images/shop/Both.jpg": [
+  1600,
+  2000
+ ],
+ "/images/shop/Both_Flat-scaled.jpg": [
+  1920,
+  2560
+ ],
+ "/images/shop/Both_OnWall.jpg": [
+  1280,
+  1600
+ ],
+ "/images/shop/Both_Wall.jpg": [
+  2000,
+  2500
+ ],
+ "/images/shop/Cold_Moon_Flat-scaled.jpg": [
+  1920,
+  2560
+ ],
+ "/images/shop/FinalMeditation_IG_PROD2-e1781829073699.jpg": [
+  845,
+  844
+ ],
+ "/images/shop/GoldenEclipse_Mockup.jpg": [
+  960,
+  1200
+ ],
+ "/images/shop/HimalayanSuperMoonSet_Both.jpg": [
+  960,
+  1200
+ ],
+ "/images/shop/Home-Office-Creative-Blue-0-2-scaled.jpeg": [
+  2560,
+  2560
+ ],
+ "/images/shop/Horsehead_OnWall.jpg": [
+  1280,
+  1600
+ ],
+ "/images/shop/HyperDetail_Mock_01.jpg": [
+  1600,
+  2000
+ ],
+ "/images/shop/HyperDetail_Mock_02.jpg": [
+  1760,
+  2200
+ ],
+ "/images/shop/HyperDetail_Mock_03.jpg": [
+  1426,
+  1782
+ ],
+ "/images/shop/HyperDetail_Mock_04.jpg": [
+  1760,
+  2200
+ ],
+ "/images/shop/IMG_8648.jpg": [
+  1200,
+  1500
+ ],
+ "/images/shop/IMG_8652.jpg": [
+  1200,
+  1500
+ ],
+ "/images/shop/IMG_8654.jpg": [
+  1200,
+  1500
+ ],
+ "/images/shop/LUNAR_ISS_TRANSIT_Room_product.jpg": [
+  1502,
+  1878
+ ],
+ "/images/shop/LUNAR_ISS_TRANSIT_Sml_Photo01_product.jpg": [
+  1600,
+  2000
+ ],
+ "/images/shop/LUNAR_ISS_TRANSIT_main_product.jpg": [
+  1864,
+  2330
+ ],
+ "/images/shop/MOONnBACKMOCK02.jpg": [
+  2000,
+  2500
+ ],
+ "/images/shop/MOONnBACK_Cover.jpg": [
+  1200,
+  1500
+ ],
+ "/images/shop/MSTR.jpg": [
+  1280,
+  1600
+ ],
+ "/images/shop/Mockup_Master.jpg": [
+  1200,
+  1500
+ ],
+ "/images/shop/Mockup_Poster.jpg": [
+  1200,
+  1500
+ ],
+ "/images/shop/Orion_OnWall.jpg": [
+  1280,
+  1600
+ ],
+ "/images/shop/Poster_Room_Mock_01.jpg": [
+  900,
+  1200
+ ],
+ "/images/shop/Poster_Room_Mock_03.jpg": [
+  901,
+  1200
+ ],
+ "/images/shop/Real_Photo.jpg": [
+  1280,
+  1600
+ ],
+ "/images/shop/SOLAR_LUNAR_ISS_TRANSIT_Small_Photo_product.jpg": [
+  960,
+  1200
+ ],
+ "/images/shop/SS_Mockup.jpg": [
+  1239,
+  1548
+ ],
+ "/images/shop/SS_MockupTable.jpg": [
+  1296,
+  1728
+ ],
+ "/images/shop/SS_MockupWall.jpg": [
+  1296,
+  1728
+ ],
+ "/images/shop/Stickerback.jpg": [
+  1200,
+  1500
+ ],
+ "/images/shop/ThroughTheBrunches_Mockup.jpg": [
+  960,
+  1200
+ ],
+ "/images/shop/Wall_Mockup_01.jpg": [
+  1600,
+  2000
+ ],
+ "/images/shop/poster_w_tube2.jpg": [
+  960,
+  1200
+ ],
+ "/images/shop/tablemock_01.jpg": [
+  1200,
+  1500
+ ]
+}

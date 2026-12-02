@@ -1,0 +1,342 @@
+{
+  "portrait": "/images/about/ZK_Portrait_LO.jpg",
+  "shooting": "/images/about/ZK_shooting.jpg",
+  "websiteImg": "/images/about/ZK_website_Image_01.jpg",
+  "gearsCover": "/images/gears/Gears__Cover-1.jpg",
+  "astro": [
+    {
+      "src": "/images/astro/57WaxingGibbousMoon_14JUL2024_V1_OnlyMoon.jpg",
+      "title": "Waxing Gibbous Moon",
+      "category": "Lunar",
+      "date": "14 Jul 2024"
+    },
+    {
+      "src": "/images/astro/Crescent_Nebula_1h40m_24_JULY2023_V6.jpg",
+      "title": "Crescent Nebula",
+      "category": "Nebula",
+      "date": "24 Jul 2023"
+    },
+    {
+      "src": "/images/astro/FullMoon_FlowerMoon_26May2021_V1.jpg",
+      "title": "Flower Moon",
+      "category": "Lunar",
+      "date": "26 May 2021"
+    },
+    {
+      "src": "/images/astro/GiantSunSpot_11MAY2024_V1_Crop.jpg",
+      "title": "Giant Sunspot",
+      "category": "Solar",
+      "date": "11 May 2024"
+    },
+    {
+      "src": "/images/astro/HOO_PI_EDIT2.jpg",
+      "title": "Nebula in HOO",
+      "category": "Nebula",
+      "date": ""
+    },
+    {
+      "src": "/images/astro/M31_StMartin_17OCT2023_V4.jpg",
+      "title": "Andromeda Galaxy (M31)",
+      "category": "Galaxy",
+      "date": "17 Oct 2023"
+    },
+    {
+      "src": "/images/astro/NorthAmericaNebula_5h25m_17OCT2022_V13.jpg",
+      "title": "North America Nebula",
+      "category": "Nebula",
+      "date": "17 Oct 2022"
+    },
+    {
+      "src": "/images/astro/Orion_Broadband_starless_PI_edit_V3.jpg",
+      "title": "Orion Nebula",
+      "category": "Nebula",
+      "date": ""
+    },
+    {
+      "src": "/images/astro/QuarterMoon.jpg",
+      "title": "First Quarter Moon",
+      "category": "Lunar",
+      "date": "17 Mar 2024"
+    },
+    {
+      "src": "/images/astro/Rosette_Nebula_04MAR2022_V9_crop-rotated.jpg",
+      "title": "Rosette Nebula",
+      "category": "Nebula",
+      "date": "04 Mar 2022"
+    },
+    {
+      "src": "/images/astro/TarantulaNeb_SHO_NGC2070_09OCT2020_V2.jpg",
+      "title": "Tarantula Nebula (NGC 2070)",
+      "category": "Nebula",
+      "date": "09 Oct 2020"
+    },
+    {
+      "src": "/images/astro/WaningGibbous_Composit_28APR2024_V1.jpg",
+      "title": "Waning Gibbous Moon",
+      "category": "Lunar",
+      "date": "28 Apr 2024"
+    }
+  ],
+  "art": [
+    "/images/art/Bloom.jpg",
+    "/images/art/CrackingOpen_n.jpg",
+    "/images/art/FrozenInTime.jpg",
+    "/images/art/IMG_6641.jpg",
+    "/images/art/IMG_7870.jpg",
+    "/images/art/IQAR5707.jpg",
+    "/images/art/KF.jpg",
+    "/images/art/OMilkBoy_hi.jpg",
+    "/images/art/RajuGood-1.jpg",
+    "/images/art/fractal_pyramid2.jpg",
+    "/images/art/wip-683x1024-1.jpg",
+    "/images/art/zubuyer-kaolin-clay-in-awe-1.jpg"
+  ],
+  "products": [
+    {
+      "slug": "moon-occults-venus-poster",
+      "name": "Moon Occults Venus – POSTERS",
+      "category": "Wall Art",
+      "price": 790,
+      "maxPrice": 5990,
+      "description": "These posters are made available due to last minute cancelation from our initial order window. Stock extremely limited",
+      "images": [
+        "/images/shop/Poster_Room_Mock_01.jpg",
+        "/images/shop/Poster_Room_Mock_03.jpg"
+      ],
+      "url": "https://zubuyerkaolin.com/product/moon-occults-venus-poster/"
+    },
+    {
+      "slug": "milkyway-poster",
+      "name": "Wonders of Milky Way – LIMITED EDITION POSTERS",
+      "category": "Wall Art",
+      "price": 790,
+      "maxPrice": 2490,
+      "description": "Two stunning posters of our home galaxy The Milky Way captured from Rangamati, Bangladesh. NOTE: Frame is not included.",
+      "images": [
+        "/images/shop/MSTR.jpg"
+      ],
+      "url": "https://zubuyerkaolin.com/product/milkyway-poster/"
+    },
+    {
+      "slug": "shiva-at-sunset-posters",
+      "name": "Shiva at Sunset – LIMITED EDITION POSTERS",
+      "category": "Wall Art",
+      "price": 788,
+      "maxPrice": 2488,
+      "description": "This photo was captured from Pokhara, Nepal of the Pumdikot Shiva Statue with the sun setting behind it. I had to walk a mile to to find this perfect alignment. I had only moments to capture this and in the end it all worked out.",
+      "images": [
+        "/images/shop/FinalMeditation_IG_PROD2-e1781829073699.jpg"
+      ],
+      "url": "https://zubuyerkaolin.com/product/shiva-at-sunset-posters/"
+    },
+    {
+      "slug": "micro-blue-moon-limited-edition-posters",
+      "name": "Micro Blue Moon – LIMITED EDITION POSTERS",
+      "category": "Wall Art",
+      "price": 789,
+      "maxPrice": 2489,
+      "description": "An informative poster featuring the stunning Micro Blue Moon of 31st May 2026 in intricate details. Available for a very limited time!",
+      "images": [
+        "/images/shop/Mockup_Master.jpg",
+        "/images/shop/Mockup_Poster.jpg"
+      ],
+      "url": "https://zubuyerkaolin.com/product/micro-blue-moon-limited-edition-posters/"
+    },
+    {
+      "slug": "himalayan-super-moonset-posters",
+      "name": "Himalayan Super Moonset – LIMITED EDITION POSTERS",
+      "category": "Wall Art",
+      "price": 699,
+      "maxPrice": 2299,
+      "description": "A stunning super full moonset captured from 2740 meter (8990 ft) elevation in the Himalayas. Each poster is signed by the photographer. NOTE: Frame is not included.",
+      "images": [
+        "/images/shop/HimalayanSuperMoonSet_Both.jpg"
+      ],
+      "url": "https://zubuyerkaolin.com/product/himalayan-super-moonset-posters/"
+    },
+    {
+      "slug": "golden-eclipse-fine-art-print",
+      "name": "Golden Eclipse – LIMITED EDITION FINE ART PRINT",
+      "category": "Wall Art",
+      "price": 2791,
+      "maxPrice": 4892,
+      "description": "High quality photo prints of the lunar eclipse of March 3rd 2026 as seen from Bandorban, Bangladesh.",
+      "images": [
+        "/images/shop/Both.jpg",
+        "/images/shop/GoldenEclipse_Mockup.jpg",
+        "/images/shop/ThroughTheBrunches_Mockup.jpg"
+      ],
+      "url": "https://zubuyerkaolin.com/product/golden-eclipse-fine-art-print/"
+    },
+    {
+      "slug": "to-the-moon-and-back-limited-edition-posters",
+      "name": "To the Moon and Back – LIMITED EDITION POSTERS",
+      "category": "Wall Art",
+      "price": 790,
+      "maxPrice": 3890,
+      "description": "A commemorative poster for the Artemis II mission to the moon. The Moon in this image was capture on the night of April 2nd 2026 when the Orion Spacecraft initiated the Trans-Lunar Injection burn that put the spacecraft on the path around the moon. This is a perfect gift for a Moon lover. Each poster is signed by the author. NOTE: Frame is not included.",
+      "images": [
+        "/images/shop/MOONnBACK_Cover.jpg",
+        "/images/shop/Stickerback.jpg",
+        "/images/shop/MOONnBACKMOCK02.jpg"
+      ],
+      "url": "https://zubuyerkaolin.com/product/to-the-moon-and-back-limited-edition-posters/"
+    },
+    {
+      "slug": "hyper-detailed-moon-limited-edition-posters",
+      "name": "Hyper Detailed Moon – LIMITED EDITION POSTERS",
+      "category": "Wall Art",
+      "price": 790,
+      "maxPrice": 3890,
+      "description": "You’ve never seen the moon in this much details! Explore the lunar surface, craters and mountains without leaving your home! This is the perfect blend of art, science and technology in one stunning image. A perfect gift for a selenophile. NOTE: Frame is not included.",
+      "images": [
+        "/images/shop/HyperDetail_Mock_01.jpg",
+        "/images/shop/HyperDetail_Mock_02.jpg",
+        "/images/shop/HyperDetail_Mock_04.jpg",
+        "/images/shop/HyperDetail_Mock_03.jpg"
+      ],
+      "url": "https://zubuyerkaolin.com/product/hyper-detailed-moon-limited-edition-posters/"
+    },
+    {
+      "slug": "our-solar-system-poster-collectors-edition",
+      "name": "Our Solar System Poster – Collector’s Edition",
+      "category": "Wall Art",
+      "price": 2490,
+      "maxPrice": null,
+      "description": "A stunning informative poster of our Solar System that includes facts on every astronomical body. Each object is captured by Zubuyer Kaolin from Dhaka, Bangladesh using various telescopes and lenses. This is a perfect gift for those who are obsessed with space and the planets!",
+      "images": [
+        "/images/shop/SS_Mockup.jpg",
+        "/images/shop/SS_MockupTable.jpg",
+        "/images/shop/SS_MockupWall.jpg",
+        "/images/shop/poster_w_tube2.jpg"
+      ],
+      "url": "https://zubuyerkaolin.com/product/our-solar-system-poster-collectors-edition/"
+    },
+    {
+      "slug": "a-year-under-the-moon-limited-edition-posters",
+      "name": "A Year Under The Moon – LIMITED EDITION POSTERS",
+      "category": "Wall Art",
+      "price": 1490,
+      "maxPrice": 4980,
+      "description": "All twelve full moon of 2025 in one stunning poster and of course you can choose to get only the last full moon of 2025 known as the Super Cold Moon! NOTE: Frame is not included.",
+      "images": [
+        "/images/shop/Both_Wall.jpg",
+        "/images/shop/Cold_Moon_Flat-scaled.jpg",
+        "/images/shop/Both_Flat-scaled.jpg",
+        "/images/shop/All_Moon_Flat-scaled.jpg"
+      ],
+      "url": "https://zubuyerkaolin.com/product/a-year-under-the-moon-limited-edition-posters/"
+    },
+    {
+      "slug": "super-moon-map-limited-edition-posters",
+      "name": "Super Moon Map – LIMITED EDITION POSTERS",
+      "category": "Wall Art",
+      "price": 1490,
+      "maxPrice": 2490,
+      "description": "A stunning map of the moon based on a very high resolution photograph of the Super Beaver Moon of 5th November 2025 captured by Zubuyer Kaolin. A perfect present for a moon-lover! Available till 12th November 2025.",
+      "images": [
+        "/images/shop/Wall_Mockup_01.jpg",
+        "/images/shop/tablemock_01.jpg"
+      ],
+      "url": "https://zubuyerkaolin.com/product/super-moon-map-limited-edition-posters/"
+    },
+    {
+      "slug": "lunar-eclipse-corn-moon-limited-edition-posters",
+      "name": "LUNAR ECLIPSE & CORN MOON – Limited Edition Posters",
+      "category": "Wall Art",
+      "price": 790,
+      "maxPrice": 2490,
+      "description": "Stunning posters of the Total Lunar Eclipse and Full Moon from 7th September 2025. Each of these highly collectible posters is personally signed by the photographer.",
+      "images": [
+        "/images/shop/Home-Office-Creative-Blue-0-2-scaled.jpeg",
+        "/images/shop/Bedroom-Modern-Grey-4-scaled.jpeg",
+        "/images/shop/Bedroom-Modern-Grey-4-1-scaled.jpeg",
+        "/images/shop/Bedroom-Modern-Grey-4-2-scaled.jpeg"
+      ],
+      "url": "https://zubuyerkaolin.com/product/lunar-eclipse-corn-moon-limited-edition-posters/"
+    },
+    {
+      "slug": "jewels-of-orion-limited-edition-posters",
+      "name": "Jewels of Orion – Limited Edition Posters",
+      "category": "Wall Art",
+      "price": 2487,
+      "maxPrice": 4980,
+      "description": "A stunning set of individually signed posters featuring the Orion and Horsehead nebula captured from Dhaka by Zubuyer Kaolin.",
+      "images": [
+        "/images/shop/Both_OnWall.jpg",
+        "/images/shop/Horsehead_OnWall.jpg",
+        "/images/shop/Orion_OnWall.jpg",
+        "/images/shop/Real_Photo.jpg"
+      ],
+      "url": "https://zubuyerkaolin.com/product/jewels-of-orion-limited-edition-posters/"
+    },
+    {
+      "slug": "space-t-shirts-limited-edition",
+      "name": "Space T-Shirts – LIMITED EDITION",
+      "category": "Swag",
+      "price": 999,
+      "maxPrice": null,
+      "description": "If you are looking for the perfect space T-shirts then you have found them! These are custom designed by Zubuyer Kaolin using images he captured using telescopes he built by his own hands.",
+      "images": [
+        "/images/shop/All_Ts.jpg",
+        "/images/shop/IMG_8648.jpg",
+        "/images/shop/IMG_8652.jpg",
+        "/images/shop/IMG_8654.jpg"
+      ],
+      "url": "https://zubuyerkaolin.com/product/space-t-shirts-limited-edition/"
+    },
+    {
+      "slug": "iss-lunar-transit-poster-limited-edition",
+      "name": "ISS Lunar Transit Poster – LIMITED EDITION",
+      "category": "Wall Art",
+      "price": 890,
+      "maxPrice": 2980,
+      "description": "A stunning poster of the International Space Station (ISS) crossing the waxing gibbous moon. Captured using a homemade telescope designed and built by Zubuyer Kaolin. Each poster is autographed by the photographer. AVAIBALE ONLY IN BANGLADESH.",
+      "images": [
+        "/images/shop/LUNAR_ISS_TRANSIT_main_product.jpg",
+        "/images/shop/LUNAR_ISS_TRANSIT_Room_product.jpg",
+        "/images/shop/LUNAR_ISS_TRANSIT_Sml_Photo01_product.jpg",
+        "/images/shop/SOLAR_LUNAR_ISS_TRANSIT_Small_Photo_product.jpg"
+      ],
+      "url": "https://zubuyerkaolin.com/product/iss-lunar-transit-poster-limited-edition/"
+    }
+  ],
+  "posts": [
+    {
+      "slug": "download-nasa-artemis-ii-images-easily",
+      "title": "Download NASA Artemis II Images easily!",
+      "date": "2026-05-22",
+      "excerpt": "NASA released over 12000 images taken by the Artemis II astronauts but downloading them is a bit tricky. Although you can find them HERE but you have to painstakingly download them one by one. But they do provide TVS files which you can use to download them in bulk but you might have to code…",
+      "cover": "/images/blog/dl_nasa_artemisII_title_img2.jpg",
+      "deepzoom": null,
+      "content": "<p>NASA released over 12000 images taken by the Artemis II astronauts but downloading them is a bit tricky. Although you can find them <strong><em><a href=\"https://eol.jsc.nasa.gov/Collections/Artemis/Artemis2/\" target=\"_blank\" rel=\"noopener\" title=\"\">HERE </a></em></strong>but you have to painstakingly download them one by one. But they do provide TVS files which you can use to download them in bulk but you might have to code your own downloader.</p>\n<p><strong>Worry not!</strong> I got you covered. I went on a vibe coding-spree and developed an over-engineered downloader for this very purpose. It&#8217;s open source so you can compile it on your own computer or modify it but if you don&#8217;t want to get into all that, you can simply download the executable file.</p>\n<h3>Disclaimer</h3>\n<p><em>This software is no way or form associated with NASA. It is developed independently to be used for educational purposes. I can&#8217;t provide any <strong>support </strong>for this program nor can I provide any <strong>warranty</strong>. It is as is and you can use it at your own risk. It works for me and that is all I can say.</em></p>\n<h3>Features</h3>\n<ol>\n<li>Reads TVS files and downloads all assets into a folder of your choosing.</li>\n<li>Comprehensive Advanced Download option where you can filter which assets you want to download based on their metadata.</li>\n<li>Preview the images as you download them so it&#8217;s not a boring experience. </li>\n<li>It&#8217;s open source, so do whatever you want with it as long as you respect the license.</li>\n<li>It gets the job done which is the most important thing!</li>\n</ol>\n<h3>System Requirements</h3>\n<ul>\n<li>Windows 10+</li>\n<li>Core i5 CPU</li>\n<li>8GB+ or more RAM</li>\n<li>Python 3.1+ if you want to compile the code yourself</li>\n<li>Internet connection</li>\n<li>17 GB free drive space for downloading the full data set</li>\n</ul>\n<h3>What&#8217;s Included</h3>\n<ul>\n<li>Executable portable EXE file that doesn&#8217;t need any installation. Just download and use.</li>\n<li>Python source code and build instructions.</li>\n<li>3 TVS file for the Artemis II mission photos.</li>\n</ul>\n<h3>How to use it</h3>\n<p><strong>Step 1: </strong>Download the files from the link below. You can find the EXE file in the <strong>&#8220;dist&#8221;</strong> folder. Run it or if you have python, run the <strong>main.py</strong> file from the <strong>&#8220;source&#8221;</strong> folder.</p>\n<p><strong>Step 2:</strong> Load the TVS file of your choosing either by downloading them from <a href=\"https://eol.jsc.nasa.gov/Collections/Artemis/Artemis2/\" target=\"_blank\" rel=\"noopener\" title=\"\"><strong><em>HERE </em></strong></a>or from the <strong>NASA_TSV_FILES</strong> folder.</p>\n<p><strong>Step 3:</strong> Select the destination download folder.</p>\n<p><strong>Step 4:</strong> Click &#8220;Bulk Download&#8221; button to start downloading everything in the list, or click &#8220;Advanced Download&#8221; to choose the assets you want to download from the list. You have filtering options to narrow your search. For example, you can chose Photo Date from the filter list, enter your desired date (date needs to match the format in the TSV list) and click add to only select photos from that particular date. Then, you can select Lens mm from the filter list and enter the focal length (i.e. 400 or 24 or 35) and click Keep to only keep selection from previously selected assets that were captured using that particular focal length.</p>\n<p><strong>Step 5:</strong> Enjoy!</p>\n<figure><img src=\"/images/blog/App_Main_Win.jpg\" loading=\"lazy\" alt=\"\" /></figure>\n<figure><img src=\"/images/blog/App_AD_Win-1.jpg\" loading=\"lazy\" alt=\"\" /></figure>\n<p>Click the button below to download the application and source code.</p>\n<div><div>\n<div data-aos= \"slide-up\" data-aos-duration=\"400\" data-aos-delay=\"0\" data-aos-easing=\"ease\" data-aos-once=\"true\"><div><a aria-label=\"\" href=\"https://drive.google.com/drive/folders/1X6oF22gzRAMci0TPl2RRhsEALnRNBnft?usp=drive_link\" rel=\"follow noopener\" target=\"_blank\" role=\"button\"><div>Download Bulk Image Downloader</div><span><svg xmlns=\"https://www.w3.org/2000/svg\" viewBox=\"0 0 384 512\" aria-hidden=\"true\" focussable=\"false\"><path d=\"M374.6 310.6l-160 160C208.4 476.9 200.2 480 192 480s-16.38-3.125-22.62-9.375l-160-160c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L160 370.8V64c0-17.69 14.33-31.1 31.1-31.1S224 46.31 224 64v306.8l105.4-105.4c12.5-12.5 32.75-12.5 45.25 0S387.1 298.1 374.6 310.6z\"></path></svg></span></a></div></div>\n</div></div>\n<p>If you find this useful or have any trouble using it, leave me a comment or share this article on your socials. If you want to support my work, feel free to browse my <a href=\"https://zubuyerkaolin.com/shop/\" title=\"Shop\"><strong>shop</strong></a>.</p>"
+    },
+    {
+      "slug": "waning-gibbous-moon-deepzoom",
+      "title": "Waning Gibbous Moon DeepZoom",
+      "date": "2025-09-16",
+      "excerpt": "71% Illuminated Waning Gibbous Moon Captured on 22 September 2024 This is one of my most detailed and largest images of the moon taken as of now (September 2025). I captured 25 panels of different sections of the moon and stitched them together to come up with this massive 144 megapixel mosaic. Each of those…",
+      "cover": "/images/blog/WaningGib_Cover.jpg",
+      "deepzoom": "https://zubuyerkaolin.com/wp-content/uploads/deepzoom/WaningGibbous_22SEP2024.dzi",
+      "content": "<!--DEEPZOOM-->\n<h4>71% Illuminated Waning Gibbous Moon Captured on 22 September 2024</h4>\n<p>This is one of my most detailed and largest images of the moon taken as of now (September 2025). I captured 25 panels of different sections of the moon and stitched them together to come up with this massive 144 megapixel mosaic. Each of those panels had 3000 frames each so in total I captured 75000 frames. The raw data itself was over 144 GB and the processing took several hundred GB of storage space. I developed my own techniques to extract the most details possible with the tools and data I had. </p>\n<p>The colors in this image is boosted to reveal minerals on the lunar surface. The red hues represent iron oxides and the the bluish regions are rich in titanium.</p>\n<p>I look forward to capturing larger and more detailed images of the moon in the near future.</p>\n<h5>GEARS</h5>\n<p>Telescope: Celestron Nexstar 8SE<br>Camera: QHY 5L III 462C<br>Mount: iOptron CEM40</p>"
+    },
+    {
+      "slug": "quarter-moon-deep-zoom",
+      "title": "Quarter Moon Deep Zoom",
+      "date": "2025-09-05",
+      "excerpt": "54% Illuminated First Quarter Moon Captured on 17 MAR 2024 by Zubuyer Kaolin This is one of my most detailed captures of the moon. I used an 8 inch Schmidt-Cassegrain telescope at 2032mm focal length and a small sensor camera. I captured 35 panels of deferent portion of the moon and stitched them together to…",
+      "cover": "/images/blog/FirstQuarterMoon_BlogCover2.jpg",
+      "deepzoom": "https://zubuyerkaolin.com/wp-content/uploads/deepzoom/halfmoon.dzi",
+      "content": "<!--DEEPZOOM-->\n<h5>54% Illuminated First Quarter Moon Captured on 17 MAR 2024 by Zubuyer Kaolin</h5>\n<p>This is one of my most detailed captures of the moon. I used an 8 inch Schmidt-Cassegrain telescope at 2032mm focal length and a small sensor camera. I captured 35 panels of deferent portion of the moon and stitched them together to create this massive moon mosaic. Each of the panels are a stack of 1000 frames. So the final image is a combination of 35,000 individual images and several hundred gigabytes of raw data. You can zoom in to various parts of the moon and enjoy the beautiful features of the lunar surface. </p>"
+    },
+    {
+      "slug": "ttartisan-500mm-f6-3",
+      "title": "TTArtisan 500mm f6.3 – Is it good for astrophotography?",
+      "date": "2024-07-17",
+      "excerpt": "I’ve been playing with the $329 TTArtisan 500mm F6.3 telephoto lens for a few months and I put it through its paces. In this blog I’m going to tell you all about it from the point of view of an astrophotographer. Grab a hot beverage and sit back, this is going to be an interesting…",
+      "cover": "/images/blog/TT_500mm6.3Cover.jpg",
+      "deepzoom": null,
+      "content": "<div>\n<p>I&#8217;ve been playing with the $329<strong> TTArtisan 500mm F6.3</strong> telephoto lens for a few months and I put it through its paces. In this blog I&#8217;m going to tell you all about it from the point of view of an astrophotographer. Grab a hot beverage and sit back, this is going to be an interesting read.</p>\n<h2>Disclosure</h2>\n<p>First thing first, TTArtisan kindly sent me this lens for review, free of charge and I get to keep it. No money exchanged hands and what I write here is all my own thoughts. They don&#8217;t have any say into how I review it.</p>\n<div><figure><img src=\"/images/blog/IMG_3817.jpg\" loading=\"lazy\" alt=\"\" /></figure><div>\n<p>Okay, let&#8217;s move on. I got really intrigued by this lens for mainly two reasons. First the price. It&#8217;s only <strong>$329 USD</strong>!! That&#8217;s way cheaper than most decent lenses if it&#8217;s class (I&#8217;ll tell you why it&#8217;s so cheap in a bit) and secondly it has a nice focal length of 500mm which is great for shooting the moon and many deepsky objects. TTArtisan does promote it as a wildlife and sports lens but I don&#8217;t see myself using it for that with any satisfactions because it lacks some very important features for that purpose. But what might seem like a disadvantage is actually very desirable for astrophotography.</p>\n</div></div>\n<h2>Build Quality and Handling</h2>\n<p>The build quality of this lens is surprisingly good. Everything is made of metal including the lens hood and the lens cover. The markings are clear. They are engraved and filled with white paint. The specs are also printed on the side of the lens in BIG fonts so no one will miss the fact that you are using a 500mm lens! </p>\n<p>The lens feels solid while handling. The focus and aperture rings operate very smoothly but has high resistance. The aperture ring rotates 90° to go from f6.3 to f32. The Focus ring rotates about 180° to go from nearest to infinity focus. Both the rings have gear profiles which can be used with a follow focus system as TTArtisan markets this as a Cinema lens. The focusing is done internally so the length does not change as you adjust focus. This is useful while doing astrophotography.</p>\n<div>\n<div>\n<figure><img src=\"/images/blog/IMG_3819.jpg\" loading=\"lazy\" alt=\"\" /></figure>\n</div>\n<div>\n<figure><img src=\"/images/blog/IMG_3834.jpg\" loading=\"lazy\" alt=\"\" /></figure>\n</div>\n</div>\n<p>The lens comes with a removable tripod mounting ring but unfortunately the base is not compatible with arca profile. Meaning you have to use a separate base plate to attach it to your tripod. The base has two 1/4 screw holes to attach a base plate. I hope TTArtisan improves on this issue and make the base arca compatible so it can be mounted to a tripod without any additional attachments.</p>\n<div><div>\n<p>The lens is made of 8 elements of which two are extra low dispersion or ED glass which helps minimize chromatic aberration. </p>\n<p>I went for the Canon EF mount version even though I use Sony cameras and I&#8217;ll tell you why in a bit. Overall I was impressed about the first impression and took it out for a spin to shoot the moon and some stars.</p>\n</div><figure><img src=\"/images/blog/ed_glass.png\" loading=\"lazy\" alt=\"\" /></figure></div>\n<h2>Specs</h2>\n<figure><table><tbody><tr><td>Focal Length</td><td>500mm (Fixed)</td></tr><tr><td>Maximum aperture</td><td>f6.3</td></tr><tr><td>Minimum Aperture</td><td>f32</td></tr><tr><td>Angle of view</td><td>5°</td></tr><tr><td>Focus Control</td><td>Manual</td></tr><tr><td>Aperture Control</td><td>Manual (Declicked)</td></tr><tr><td>Optical Design</td><td>8 elements in 5 groups</td></tr><tr><td>ED Elements</td><td>2</td></tr><tr><td>Lens hood included</td><td>Yes</td></tr><tr><td>Mount Options</td><td>E/Z/RF/L/X/GFX/EF/F</td></tr><tr><td>Tripod mounting ring included</td><td>Yes</td></tr><tr><td>Construction</td><td>Full Metal Body</td></tr><tr><td>Full frame image circle</td><td>Yes</td></tr><tr><td>Closest focus distance</td><td>3.3m</td></tr><tr><td>Filter Diameter</td><td>82mm</td></tr><tr><td>Diaphragm blades</td><td>12</td></tr><tr><td>Weight</td><td>Around 1564 &#8211; 1617g (Depending on mounts)</td></tr><tr><td>Length (EF Mount)</td><td>290mm body + 35mm lens hood</td></tr></tbody></table></figure>\n<h2>What is it good for?</h2>\n<p>Being a fully manual lens and a slow aperture of f6.3, I don&#8217;t find it very useful to do any wildlife or action photography with this. It has no built-in image stabilization hence the lower price. At its maximum aperture of f6.3 it is not ideal for fast subjects. So, not only one has to scramble to find focus but also keep the subject steady in frame. Forget about shooting your kids during their soccer match.</p>\n<p>However, this is not a problem when shooting static or slow moving targets like landscapes, the moon and the stars. Focus is usually done manually and Image stabilization has no use for astrophotography. Your lens is often mounted on a tripod or a star tracker that locks on to your subject. So, in my opinion this lens is really best suited for astrophotography. If you are starting out and don&#8217;t want to break your bank on expensive telescopes, this might be a really good option!</p>\n<figure><img src=\"/images/blog/IMG_3827.jpg\" loading=\"lazy\" alt=\"\" /></figure>\n<p>If you are considering this lens for astrophotography, I recommend going for the <strong>Canon EF mount</strong> even if you use mirrorless or other camera brands and that is because of the back focus distance the EF mount provides. I use Sony mirrorless cameras myself but went for the EF mount because I also plan to use this lens with my dedicated cooled astro cameras. The 44mm back focus of the EF mount gives me the option to use an adapter where I could use 2&#8243; astro filters like Ha, OIII or a light pollution filters. It is even possible to use a filter wheel if you desire. It&#8217;s always good to plan ahead.</p>\n<h2>Sample Images</h2>\n<p>Before you see the shots I took with this lens, you should know a bit about my techniques and my approach. I like to take as much advantage of my gears as possible. I work quite a lot in post to clean up my images and present it the best way I can. Don&#8217;t expect your images turning up like mine if you are taking a single handheld shot and judging the lens for that. And that being said, I was very surprised by the result this lens produced. Check out the images I shot and then we&#8217;ll talk about the pros and cons of this lens.</p>\n<figure><img src=\"/images/blog/PinkMoon_500mm_OnlyMoon_23APR2024.jpg\" loading=\"lazy\" alt=\"\" /><figcaption>Sony a6400 + TTArtisan 500mm f6.3 EF ED + Skywatcher Star Adventurer Pro Star Tracker | Stack of 75 1/80s exposure, ISO 100, Cropped</figcaption></figure>\n<div>\n<div>\n<figure><img src=\"/images/blog/PinkMoon_500mm_23APR2024_V2.jpg\" loading=\"lazy\" alt=\"\" /><figcaption>HDR Composite | 75 exp stack for the moon blended with 1 sec exp of foreground | ISO 200, F10, Sony a6400</figcaption></figure>\n</div>\n<div>\n<figure><img src=\"/images/blog/12_WaxingCrescentMoon_09JUL2024_V1.jpg\" loading=\"lazy\" alt=\"\" /><figcaption>2 shot composite, 1 sec for the moon, 2 sec for foreground. ISO 400, f/9, Sony a6400</figcaption></figure>\n</div>\n</div>\n<div>\n<div>\n<figure><img src=\"/images/blog/FullMoon_EVE_22APR2024_V2.jpg\" loading=\"lazy\" alt=\"\" /><figcaption>2 shot Composite | ISO 200, F8, Sony a6400</figcaption></figure>\n</div>\n<div>\n<figure><img src=\"/images/blog/80WaxingGibboous_TTArtisan_19APR2024_V1.jpg\" loading=\"lazy\" alt=\"\" /><figcaption>75 exp stack for the moon, 1/80s, ISO 100, F6.3, Sony a6400</figcaption></figure>\n</div>\n</div>\n<figure><img src=\"/images/blog/57WaxingGibbousMoon_14JUL2024_V1_OnlyMoon_.jpg\" loading=\"lazy\" alt=\"\" /><figcaption>75 exposure stacked, 1/60s, ISO 400, f/11, Sony a6400</figcaption></figure>\n<figure><img src=\"/images/blog/GiantSunSpot_11MAY2024_V2.jpg\" loading=\"lazy\" alt=\"\" /><figcaption>Stack of 100 exposures at 1/100s, ISO 200, f11, Sony a6400, white light solar filter, Cropped</figcaption></figure>\n<h2>Vignetting</h2>\n<p>The lens shows some vignetting in the corners on Sony full frame cameras which TTArtisan admitted on their website. The effect slightly improved at higher f-stops and supposedly goes away at f22. This is probably caused by the narrow diameter of the Sony E mount. It is a non issue on any APS-C size sensor cameras. I cannot confirm the results on other cameras as I only tested this on Sony full frame and APS-C cameras.</p>\n<figure><img src=\"/images/blog/vignetting_sonya7C-1.jpg\" loading=\"lazy\" alt=\"\" /></figure>\n<h2>Sharpness and Contrast</h2>\n<p>At its widest aperture of f6.3 the lens is a bit soft but it improves quite a bit at f8 and is at it&#8217;s best at f11. If you are using this lens to shoot distant landscapes or the moon I recommend using a tripod with aperture setting between f8-f11. Increasing the f-stop beyond f11 has no significant impact in sharpness.</p>\n<figure><img src=\"/images/blog/sharpness.jpg\" loading=\"lazy\" alt=\"\" /></figure>\n<h2>Distortion and Chromatic Aberration</h2>\n<p>I&#8217;m very happy to say that the lens shows no noticeable distortion but at its widest aperture it does show chromatic aberration in the form of blue fringing along high contrast edges. CA improves at higher f-stops between f8-f11. If some CA still remains, it can be easily removed in post processing. At this price point I don&#8217;t have a lot to complain about.</p>\n<figure><img src=\"/images/blog/ca.jpg\" loading=\"lazy\" alt=\"\" /><figcaption>Increased the saturation to exaggerate the effect of chromatic aberration.</figcaption></figure>\n<figure><img src=\"/images/blog/cleanup.jpg\" loading=\"lazy\" alt=\"\" /><figcaption>The image cleaned up nicely in post. This is a single 1/30s exposure at f/11 but stacking multiple exposures can result is cleaner and sharper result.</figcaption></figure>\n<h2>Star performance</h2>\n<p>I didn&#8217;t really get a good change to properly test this lens on deepsky targets due to bad weather but managed to capture 16 minutes of data on the Lagoon Nebula (M16) to demonstrate its star performance. </p>\n<p>I used a Sony a6400 camera and Skywatcher Star Adventurer star tracker. Took 50&#215;20 seconds exposures without any filters. Then I stacked the sub frames in DeepSkyStacker and removed gradients using Graxpert. Then I applied some noise reduction. I did not use any deconvolution to affect the star shapes nor have I done any color corrections.</p>\n<figure><img src=\"/images/blog/M16_TTArtisan_16min.jpg\" loading=\"lazy\" alt=\"\" /><figcaption>The Lagoon Nebula (M16) | Sony a6400 APS-C | 50x20s subs at ISO 800, 16min total integration time. Stacked in DeepSkyStacker and processed in PixInsight.</figcaption></figure>\n<figure><img src=\"/images/blog/dso_corner_stars.jpg\" loading=\"lazy\" alt=\"\" /><figcaption>The above image shows 400x400px sample of the far edges and center of the image.</figcaption></figure>\n<p>As you can see in this brief test, the stars look very promising. Some star shapes look a bit smeared but this could be because of wind, bad tracking or the lens mount adapter I was using. I&#8217;ll be doing more tests on deepsky objects and update this review. But what I see so far, the stars look nice and round. The corner performance looks very good with no star elongation or coma and the field looks quite flat. I expected this lens to perform lot worse considering its price point. I&#8217;m pleasantly surprised.</p>\n<h2>Pros and cons</h2>\n<p>Considering its price tag this lens has a lot of great features but you should also know that it has some limitations. Let&#8217;s talk about that.</p>\n<div>\n<div>\n<h3><strong>Pros</strong></h3>\n<ol>\n<li>500mm Focal length</li>\n<li>No visible lens distortion</li>\n<li>Solid full metal construction</li>\n<li>Smooth and sturdy focusing ring</li>\n<li>Comes with tripod mounting ring</li>\n<li>2 ED glass elements</li>\n<li>Good image quality and color rendition</li>\n<li>Compact package</li>\n<li>Geared focus and aperture rings</li>\n</ol>\n</div>\n<div>\n<h3><strong>Cons</strong></h3>\n<ol>\n<li>A bit soft at f6.3</li>\n<li>Declicked aperture ring</li>\n<li>Visible chromatic aberration at wide apertures</li>\n<li>No Autofocus and image stabilization</li>\n<li>Tripod mount not arca compatible</li>\n<li>Slow for fast action photography</li>\n</ol>\n</div>\n</div>\n<h2>Who is this lens for?</h2>\n<p>Astrophotographers! Yes, I think this lens will be a fantastic first purchase for an aspiring astrophotographer. This is a great alternative to a refractor telescope where you don&#8217;t have to fiddle with back focus distance or buy separate T-ring adapters. The focal length is great for shooting the moon, the sun and deepsky objects. The manual controls are very convenient and can easily be adapted for astro autofocusing systems. This lens can open up a universe of possibilities. </p>\n<h2>Conclusion</h2>\n<p>Based on my tests the TTArtisan 500mm f6.3 lens performed beyond my expectation. This is not a perfect lens by any measure but for what it&#8217;s worth, it delivers very acceptable results. It is a fantastic kit to shoot celestial and static objects at a distance. The build quality is very good and the inclusion of ED glasses at this price point is a big win. Overall I am quite satisfied with this lens and see myself using it often. If you are in the market for a decent lens that will get you started in astrophotography then I can positively recommend this lens.</p>\n<h2>Here are my final scores:</h2>\n<p>Build Quality: 8 / 10<br>Optical Performance: 7.5 / 10<br>Features: 6.5 / 10<br>Value for money: 10 / 10<br><strong>Overall: 8 / 10</strong><br></p>\n<p>If you find this review helpful, feel free to leave a comment below. Let me know if you have any additional questions or thoughts. And if you plan to buy this lens, please use my affiliate link below. With every purchase I get a small kickback at no extra cost to you. This will support me greatly and help me create more and better contents. Thank you!</p>\n<div>\n<div><a href=\"https://ttartisan.store/products/500mm?ref=6qad52tr\" target=\"_blank\" rel=\"noreferrer noopener\">Buy Now</a></div>\n</div>\n</div>"
+    }
+  ]
+}

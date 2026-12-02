@@ -1,7 +1,6 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
@@ -11,6 +10,19 @@ const nextConfig: NextConfig = {
         as: "*.css",
       },
     },
+  },
+  images: {
+    remotePatterns: [{ protocol: "https", hostname: "i.ytimg.com" }],
+  },
+  // Deep-zoom moon mosaics are tiled on the original server; proxy them so
+  // OpenSeadragon can load them same-origin (no CORS headers upstream).
+  async rewrites() {
+    return [
+      {
+        source: "/deepzoom/:path*",
+        destination: "https://zubuyerkaolin.com/wp-content/uploads/deepzoom/:path*",
+      },
+    ];
   },
 };
 

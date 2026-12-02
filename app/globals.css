@@ -1,26 +1,108 @@
 @import "tailwindcss";
+@plugin "@tailwindcss/typography";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  --color-ink: #07080c;
+  --color-night: #0d0f15;
+  --color-panel: #12151d;
+  --color-line: rgb(255 255 255 / 0.08);
+  --color-mist: #a3a8b8;
+  --color-star: #f4f1ea;
+  --color-moon: #e9c98f;
+  --color-moon-soft: #f3dfb8;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-instrument);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-twinkle: twinkle 6s ease-in-out infinite;
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  @keyframes twinkle {
+    0%, 100% { opacity: 0.35; }
+    50% { opacity: 1; }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+  }
+  body {
+    background: var(--color-ink);
+    color: var(--color-star);
+    font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection {
+    background: var(--color-moon);
+    color: var(--color-ink);
+  }
+}
+
+@utility container-x {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  @media (width >= 48rem) {
+    padding-inline: 2rem;
+  }
+}
+
+@utility text-balance {
+  text-wrap: balance;
+}
+
+/* Subtle starfield used behind hero/sections */
+@utility starfield {
+  background-image:
+    radial-gradient(1px 1px at 20px 30px, rgb(255 255 255 / 0.6), transparent),
+    radial-gradient(1px 1px at 120px 80px, rgb(255 255 255 / 0.4), transparent),
+    radial-gradient(1.5px 1.5px at 200px 160px, rgb(255 255 255 / 0.5), transparent),
+    radial-gradient(1px 1px at 280px 40px, rgb(255 255 255 / 0.35), transparent),
+    radial-gradient(1px 1px at 340px 220px, rgb(255 255 255 / 0.45), transparent);
+  background-size: 380px 260px;
+}
+
+@utility grain {
+  position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.06;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+}
+
+/* Blog prose tweaks */
+.prose-cosmos {
+  --tw-prose-body: #c9ccd6;
+  --tw-prose-headings: var(--color-star);
+  --tw-prose-links: var(--color-moon);
+  --tw-prose-bold: var(--color-star);
+  --tw-prose-bullets: var(--color-moon);
+  --tw-prose-counters: var(--color-moon);
+  --tw-prose-quotes: var(--color-star);
+  --tw-prose-hr: rgb(255 255 255 / 0.1);
+  --tw-prose-captions: var(--color-mist);
+}
+.prose-cosmos img {
+  border-radius: 1rem;
+}
+.prose-cosmos figure,
+.prose-cosmos .wp-block-media-text {
+  margin-block: 2rem;
+}
+.prose-cosmos iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border-radius: 1rem;
 }
